@@ -1,0 +1,6 @@
+# Apache/XAMPP: solo la interfaz y assets son publicos.
+Options -Indexes
+RedirectMatch 404 (?i)/(?:\.[^/]*|src|scripts|tests|vendor|resultados-ocr)(?:/|$)
+<FilesMatch "(?i)\.(?:ps1|bat|py|md|ini|json|lock|txt|phar)$">
+    Require all denied
+</FilesMatch>

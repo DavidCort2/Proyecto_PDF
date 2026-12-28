@@ -1,0 +1,16 @@
+{
+  "name": "herramientas/unir-pdf",
+  "description": "Unificador sencillo de PDF en PHP",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.0",
+    "ext-zlib": "*",
+    "setasign/fpdf": "^1.9",
+    "setasign/fpdi": "^2.6.9"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true
+  }
+}
